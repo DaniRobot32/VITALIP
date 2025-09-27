@@ -1,0 +1,569 @@
+/* ESTILOS GENERALES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+section {
+    padding: 60px 0;
+}
+
+h1, h2 {
+    margin-bottom: 20px;
+    color: #2E8B57; /* Verde principal */
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+/* HEADER / HERO */
+header {
+    background: linear-gradient(135deg, #2E8B57 0%, #FF8C00 100%); /* Verde a Naranja */
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.logo {
+    width: 150px;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: white;
+}
+
+header p {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+
+/* QUIENES SOMOS */
+#quienes-somos {
+    background-color: #f8f9fa; /* Fondo gris muy claro */
+    text-align: center;
+}
+
+/* INGREDIENTE */
+#ingrediente {
+    text-align: center;
+}
+
+.producto-img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 10px;
+    margin: 30px auto;
+    display: block;
+}
+
+.ingrediente-destacado {
+    background-color: #FF8C00; /* Naranja */
+    color: white;
+    display: inline-block;
+    padding: 10px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+/* CONTACTO */
+#contacto {
+    background-color: #2E8B57; /* Verde */
+    color: white;
+    text-align: center;
+}
+
+#contacto h2 {
+    color: white;
+}
+
+.info-contacto {
+    font-size: 1.3rem;
+    margin: 10px 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+    
+    header {
+        padding: 60px 20px;
+    }
+    
+    .info-contacto {
+        font-size: 1.1rem;
+    }
+}
+
+/* PRODUCTO SECTION */
+#producto {
+    text-align: center;
+    background-color: #f8f9fa; /* Mismo fondo que Quiénes Somos */
+}
+
+/* FOOTER */
+footer {
+    background-color: #333; /* Color oscuro para el footer */
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+}
+
+footer .container {
+    padding: 20px 0;
+}
+
+footer p {
+    margin: 0;
+    color: #fff;
+}
+
+/* NUEVOS ESTILOS PARA LAS SECCIONES ACTUALIZADAS */
+
+/* Section Base Styles */
+.dark-section {
+    background-color: #2E8B57;
+    color: white;
+}
+
+.dark-section h2 {
+    color: white;
+}
+
+/* Content Grid Layout */
+.content-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.reverse {
+    direction: rtl;
+}
+
+.reverse > * {
+    direction: ltr;
+}
+
+.text-content, .image-content {
+    padding: 20px;
+}
+
+.section-img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Problemática Styles */
+.problem-list {
+    text-align: left;
+    margin: 20px 0;
+}
+
+.problem-list li {
+    margin-bottom: 10px;
+    padding-left: 20px;
+    position: relative;
+}
+
+.problem-list li::before {
+    content: "•";
+    color: #FF8C00;
+    font-size: 1.5em;
+    position: absolute;
+    left: 0;
+}
+
+/* Solución Styles */
+.solution-list li {
+    margin-bottom: 15px;
+    padding: 10px;
+    background-color: #f8f9fa;
+    border-left: 4px solid #FF8C00;
+}
+
+/* Propiedades Grid */
+.propiedades-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.propiedad {
+    padding: 15px;
+    background-color: #FF8C00;
+    color: white;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Mercado Meta Grid */
+.target-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.target-item {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: rgba(255,255,255,0.1);
+    border-radius: 10px;
+}
+
+/* Propuesta de Valor */
+.value-quote {
+    font-size: 1.3rem;
+    font-style: italic;
+    text-align: center;
+    padding: 40px;
+    background-color: #f8f9fa;
+    border-left: 5px solid #FF8C00;
+    border-radius: 5px;
+}
+
+/* Competencia Grid */
+.competition-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.competitor {
+    text-align: center;
+    padding: 20px;
+    background-color: rgba(255,255,255,0.1);
+    border-radius: 10px;
+}
+
+.competitor-img {
+    height: 100px;
+    background-color: rgba(255,255,255,0.2);
+    border-radius: 10px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.vitalip-highlight {
+    background-color: #FF8C00;
+    transform: scale(1.05);
+}
+
+.price {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #FF8C00;
+}
+
+.vitalip-highlight .price {
+    color: white;
+}
+
+/* Estudio de Mercado */
+.study-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.study-item {
+    text-align: center;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+}
+
+.constructo-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.constructo-list li {
+    padding: 10px 20px;
+    background-color: #2E8B57;
+    color: white;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .competition-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .target-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* COMPETENCIA STYLES */
+.competition-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.competitor {
+    text-align: center;
+    padding: 25px 20px;
+    background-color: rgba(255,255,255,0.1);
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.competitor:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.competitor-img {
+    width: 100%;
+    height: 120px;
+    object-fit: contain;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    background-color: rgba(255,255,255,0.9);
+    padding: 10px;
+}
+
+.competitor h3 {
+    color: white;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+.price {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #FF8C00;
+    margin: 0;
+}
+
+/* DESTACAR VITALIP */
+.vitalip-highlight {
+    background-color: #FF8C00;
+    border: 2px solid white;
+    transform: scale(1.05);
+}
+
+.vitalip-highlight h3 {
+    color: white;
+}
+
+.vitalip-highlight .price {
+    color: white;
+    font-size: 1.5rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .competition-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+    
+    .competitor {
+        padding: 20px 15px;
+    }
+    
+    .competitor-img {
+        height: 100px;
+    }
+    
+    .vitalip-highlight {
+        transform: scale(1.02);
+    }
+}
+
+@media (max-width: 480px) {
+    .competition-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ESTADÍSTICAS STYLES */
+.stats-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    margin-top: 40px;
+}
+
+.stat-item {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.stat-item.reverse {
+    direction: rtl;
+}
+
+.stat-item.reverse > * {
+    direction: ltr;
+}
+
+.stat-image img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.stat-content h3 {
+    color: #2E8B57;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+/* ANTES Y DESPUÉS STYLES */
+.comparison-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin: 40px 0;
+}
+
+.comparison-item {
+    text-align: center;
+}
+
+.comparison-item h3 {
+    color: white;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+.comparison-img {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 10px;
+    border: 3px solid white;
+}
+
+/* FRASE FINAL STYLES */
+.final-quote {
+    font-size: 1.4rem;
+    font-style: italic;
+    text-align: center;
+    padding: 60px 40px;
+    background: linear-gradient(135deg, #2E8B57 0%, #FF8C00 100%);
+    color: white;
+    border-radius: 10px;
+    margin: 40px 0;
+}
+
+/* EQUIPO STYLES */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.team-member {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    border-left: 4px solid #FF8C00;
+}
+
+.team-member h3 {
+    color: #2E8B57;
+    margin-bottom: 10px;
+}
+
+/* INSTITUCIÓN STYLES */
+.institution-header {
+    text-align: center;
+    padding: 40px 0;
+}
+
+.institution-header h3 {
+    color: white;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.institution-logos {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.institution-logos span {
+    padding: 10px 20px;
+    background-color: rgba(255,255,255,0.1);
+    border-radius: 5px;
+    color: white;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .stat-item {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .comparison-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .institution-logos {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .final-quote {
+        padding: 40px 20px;
+        font-size: 1.2rem;
+    }
+}
